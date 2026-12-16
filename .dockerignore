@@ -1,0 +1,7 @@
+.git
+.gitignore
+.dockerignore
+Dockerfile
+vercel.json
+portfolio_db.sql
+postman_collection.json
